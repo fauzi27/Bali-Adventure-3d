@@ -1,0 +1,6 @@
+{
+  "name": "Kuta Selatan 1:1",
+  "description": "Jelajahi Kuta Selatan, Badung, Bali seukuran aslinya dengan skuter, wajan, dan nasi jinggo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
